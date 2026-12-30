@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Собеседования · Отдел кадров</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <strong class="brand"><b aria-hidden="true"></b>Отдел кадров</strong>
+  <nav><button data-act="home" class="active"><i data-icon="users"></i>Специалисты</button>
+    <button data-act="catalog"><i data-icon="layers"></i>Навыки</button></nav>
+  <div class="account">Кабинет менеджера</div>
+</div></header>
+<main class="wrap">
+  <div class="heading"><h1>Технические собеседования</h1>
+    <button class="primary" data-act="person"><i data-icon="plus"></i>Добавить специалиста</button></div>
+  <div class="grid">
+    <aside><h2>Специалисты <small id="count"></small></h2><div class="search"><i data-icon="search"></i><input id="query" type="search" placeholder="Поиск по ФИО или навыку" aria-label="Поиск по ФИО или навыку"></div>
+      <div id="list"></div></aside>
+    <section id="detail"></section>
+  </div>
+</main>
+<dialog><form id="form"><div id="fields"></div><p role="alert" hidden></p><footer></footer></form></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>
